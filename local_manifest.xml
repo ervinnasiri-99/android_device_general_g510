@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="ervinnasiri" fetch="https://github.com/ervinnasiri-99" />
+  <default remote="ervinnasiri" revision="main" sync-j="4" />
+  <project path="device/general/g510" name="android_device_general_g510" />
+  <project path="vendor/general/g510" name="android_vendor_general_g510" />
+</manifest>
